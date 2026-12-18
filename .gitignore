@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/
+*.csv
+
+# Processed data
+data/processed/
+*.parquet
+
+# Models
+models/
+*.pkl
+*.joblib
+
+# Generated reports
+reports/
+
+# Secrets
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
